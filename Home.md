@@ -11,3 +11,4 @@
 - Custom Exception 정의
 - REST API이며 DjangoRestFrameWork를 사용하지 않음
 - django-jazzy로 Admin Page 변경
+- django management를 이용한 초기 셋팅 명령어 등록
