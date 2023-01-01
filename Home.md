@@ -10,3 +10,4 @@
   - View에서 Exception 명시 가능
 - Custom Exception 정의
 - REST API이며 DjangoRestFrameWork를 사용하지 않음
+- django-jazzy로 Admin Page 변경
