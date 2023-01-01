@@ -1,3 +1,12 @@
 # Concept
 
 - 자주 챙겨보는 블로그를 공유해서 보자.
+
+# Feature
+- django email을 이용한 email 전송
+  - google SMTP 활용
+  - Redis를 이용한 캐싱 처리
+- Middleware Exception Handling 처리
+  - View에서 Exception 명시 가능
+- Custom Exception 정의
+- REST API이며 DjangoRestFrameWork를 사용하지 않음
