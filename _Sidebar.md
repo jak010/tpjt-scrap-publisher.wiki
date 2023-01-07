@@ -1,8 +1,12 @@
 # INDEX
 
 - [README](https://github.com/jak010/tpjt-scrap-publisher/wiki)
+- [PROJECT STRUCTURE](https://github.com/jak010/tpjt-scrap-publisher/project_structure.md)
 
-## 개발 노트
+## DEVELOP
+
+- [개발 노트](https://github.com/jak010/tpjt-scrap-publisher/wiki/develop_note)
+- [개발 기능](https://github.com/jak010/tpjt-scrap-publisher/wiki/develop_feature)
 
 ## API Specification
 
