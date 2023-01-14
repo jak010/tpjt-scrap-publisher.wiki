@@ -1,23 +1,21 @@
-# Member Api
-
-## Content
+# Content
  - [사용자 로그인](#사용자-로그인)
  - [사용자 생성하기](#사용자-생성하기)
  - [사용자 목록조회](#사용자-목록조회)
 
 
-## Specification
+# Specification
 
-### 사용자 로그인
+## 사용자 로그인
 
 - Method : `POST`
 - URL: `/api/member/login`
 
-#### Request
+### Request
   - `email` : str
   - `password` : str
 
-#### Response
+### Response
 - `200`, OK
     ```json
     {
@@ -28,16 +26,16 @@
     
 ---
 
-### 사용자 생성하기
+## 사용자 생성하기
 
 - Method : `POST`
 - URL: `/api/member`
 
-#### Request
+### Request
   - `email` : str
   - `password` : str
 
-#### Response
+### Response
 
 - `200`, OK
     ```json
@@ -55,11 +53,11 @@
     ```
 ---
 
-###  사용자 목록조회
+##  사용자 목록조회
 - Method : `GET`
 - URL: `/api/member/list`
 
-####  Response
+###  Response
 
 - `200`, OK
     ```json
